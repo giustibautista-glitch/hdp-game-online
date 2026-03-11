@@ -1,0 +1,13 @@
+{
+  "name": "hdp-online-game",
+  "version": "1.0.0",
+  "description": "HDP Online - Multiplayer Card Game inspired by Cards Against Humanity",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["cards", "game", "multiplayer", "websocket"],
+  "license": "MIT"
+}

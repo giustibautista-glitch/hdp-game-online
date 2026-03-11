@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: hdp-game-server
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CLIENT_URL
+        value: https://hdp-game.vercel.app  # Cambia esto a tu URL de Vercel
+    healthCheckPath: /health
